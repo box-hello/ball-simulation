@@ -1,4 +1,4 @@
-# Hey! You can use this Ball simulation for free without credits.Remember you will need pygame.to install pygame run this command pip install pygame
+
 import pygame
 import sys
 import os
